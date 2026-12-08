@@ -1,5 +1,5 @@
 {
- "last_bulletin": "2026-12-07",
+ "last_bulletin": "2026-12-08",
  "links": {
   "//blog.cloudflare.com/search-for-agents": "2026-11-26T10:00:58.740080+00:00",
   "//braziljournal.com/avra-faz-rodada-para-escalar-sua-ai-para-pmes": "2026-11-26T10:00:58.740080+00:00",
@@ -11,20 +11,19 @@
   "//infoq.com/articles/mobile-ai-cost-latency-budgets": "2026-12-02T10:00:38.617561+00:00",
   "//infoq.com/news/2026/11/anthropic-claude-ship": "2026-11-29T10:01:32.676499+00:00",
   "//infoq.com/news/2026/11/aws-lambda-30-minute-timeout": "2026-11-25T10:01:08.631071+00:00",
-  "//infoq.com/news/2026/11/claude-code-leaking-secrets": "2026-11-23T10:01:08.596203+00:00",
   "//infoq.com/news/2026/11/doordash-decoupled-search": "2026-12-01T10:01:12.682677+00:00",
   "//infoq.com/news/2026/11/foundry-agent-optimizer-loop": "2026-11-30T10:01:14.696902+00:00",
   "//infoq.com/news/2026/11/github-css-migration": "2026-11-26T10:00:58.740080+00:00",
-  "//infoq.com/news/2026/11/harness-new-operating-system": "2026-11-23T10:01:08.596203+00:00",
   "//infoq.com/news/2026/11/mock-service-worker-v3": "2026-11-26T10:00:58.740080+00:00",
   "//infoq.com/news/2026/11/nextjs-16-4-cache-components": "2026-11-30T10:01:14.696902+00:00",
   "//infoq.com/news/2026/11/openai-git-pando": "2026-11-25T10:01:08.631071+00:00",
   "//infoq.com/news/2026/11/pinecone-postgresql-vector": "2026-11-29T10:01:32.676499+00:00",
-  "//infoq.com/news/2026/11/postgresql-19-released": "2026-11-23T10:01:08.596203+00:00",
   "//infoq.com/news/2026/11/qcon-sf-openai-lessons": "2026-11-24T10:01:10.325994+00:00",
   "//infoq.com/news/2026/11/rust-1-100-never-types": "2026-11-25T10:01:08.631071+00:00",
   "//infoq.com/news/2026/12/aws-amplify-relaunch-postgres": "2026-12-07T10:01:16.864607+00:00",
+  "//infoq.com/news/2026/12/aws-api-gateway-api-portal": "2026-12-08T10:01:09.725611+00:00",
   "//infoq.com/news/2026/12/aws-context-ga": "2026-12-03T10:01:24.920668+00:00",
+  "//infoq.com/news/2026/12/chrome-154-iframe": "2026-12-08T10:01:09.725611+00:00",
   "//infoq.com/news/2026/12/cloudflare-kitesurf-open-source": "2026-12-02T10:00:38.617561+00:00",
   "//infoq.com/news/2026/12/datadog-pg-proxy": "2026-12-07T10:01:16.864607+00:00",
   "//infoq.com/news/2026/12/google-a2ui-1": "2026-12-07T10:01:16.864607+00:00",
@@ -41,10 +40,11 @@
   "//techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex": "2026-12-03T10:01:24.920668+00:00",
   "//techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": "2026-12-06T10:01:22.565594+00:00",
   "//techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation": "2026-12-07T10:01:16.864607+00:00",
+  "//techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version": "2026-12-08T10:01:09.725611+00:00",
   "//tecnoblog.net/noticias/amazon-anuncia-pacote-office-com-ia-para-brigar-com-microsoft-e-google": "2026-12-01T10:01:12.682677+00:00",
   "//tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez": "2026-12-01T10:01:12.682677+00:00",
   "//theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign": "2026-12-03T10:01:24.920668+00:00",
   "//theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography": "2026-12-06T10:01:22.565594+00:00",
-  "//theverge.com/games/1039770/binding-of-isaac-ai-music": "2026-11-23T10:01:08.596203+00:00"
+  "//theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect": "2026-12-08T10:01:09.725611+00:00"
  }
 }
