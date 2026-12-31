@@ -1,5 +1,5 @@
 {
- "last_bulletin": "2026-12-30",
+ "last_bulletin": "2026-12-31",
  "links": {
   "//blog.cloudflare.com/defending-against-ai-powered-cyber-attacks": "2026-12-23T10:01:08.645388+00:00",
   "//blog.cloudflare.com/oidc-workers-bindings": "2026-12-17T10:01:21.700850+00:00",
@@ -8,6 +8,7 @@
   "//cnbc.com/2026/12/20/anthropic-ai-claude.html": "2026-12-21T10:01:08.836942+00:00",
   "//epoch.ai/data-insights/laptop-open-models-eci-gap": "2026-12-27T10:01:02.451913+00:00",
   "//infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag": "2026-12-23T10:01:08.645388+00:00",
+  "//infoq.com/news/2026/12/agoda-rsql-filter-state": "2026-12-31T10:01:38.403749+00:00",
   "//infoq.com/news/2026/12/android-cli-skills-updates": "2026-12-28T10:01:09.339894+00:00",
   "//infoq.com/news/2026/12/automated-rust-transcoding": "2026-12-17T10:01:21.700850+00:00",
   "//infoq.com/news/2026/12/bend-formal-autoresearch-loops": "2026-12-28T10:01:09.339894+00:00",
@@ -26,6 +27,8 @@
   "//infoq.com/news/2026/12/kiro-crew-software-factory": "2026-12-21T10:01:08.836942+00:00",
   "//infoq.com/news/2026/12/lean-code-verification": "2026-12-28T10:01:09.339894+00:00",
   "//infoq.com/news/2026/12/lightpanda-1-zig-browser": "2026-12-29T10:02:05.382483+00:00",
+  "//infoq.com/news/2026/12/mooncrack-credential-stealing": "2026-12-31T10:01:38.403749+00:00",
+  "//infoq.com/news/2026/12/nuxt-4-7-mcp": "2026-12-31T10:01:38.403749+00:00",
   "//infoq.com/news/2026/12/openai-software-factory": "2026-12-20T10:01:01.481694+00:00",
   "//infoq.com/news/2026/12/parcel-3-alpha-rust": "2026-12-30T10:01:42.813014+00:00",
   "//infoq.com/news/2026/12/storybook-11-agent-skills": "2026-12-22T10:01:04.922754+00:00",
@@ -41,6 +44,7 @@
   "//techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": "2026-12-29T10:02:05.382483+00:00",
   "//tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac": "2026-12-30T10:01:42.813014+00:00",
   "//tecnoblog.net/noticias/google-comeca-a-exibir-anuncios-nos-resumos-de-ia-no-brasil": "2026-12-17T10:01:21.700850+00:00",
-  "//tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites": "2026-12-23T10:01:08.645388+00:00"
+  "//tecnoblog.net/noticias/google-finalmente-admite-que-seus-resumos-de-ia-derrubam-acessos-a-sites": "2026-12-23T10:01:08.645388+00:00",
+  "//theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": "2026-12-31T10:01:38.403749+00:00"
  }
 }
